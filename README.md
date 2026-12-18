@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/0283-move-zeroes) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -154,4 +155,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1661-average-time-of-process-per-machine](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1661-average-time-of-process-per-machine) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1978-employees-whose-manager-left-the-company) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Prefix Sum
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
