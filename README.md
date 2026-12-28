@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1903-largest-odd-number-in-string) |
+| [3894-traffic-signal-color](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
