@@ -170,4 +170,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/mokshamehta06/DSA-PROBLEMS/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
